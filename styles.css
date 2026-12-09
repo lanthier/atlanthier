@@ -321,7 +321,7 @@ a:hover {
   filter: grayscale(1) contrast(1.1) sepia(0.15);
 }
 
-/* Wider screens: crop the portrait photo to a landscape frame, keeping the subject in view */
+/* Wider screens: crop the photo to a 4:3 frame, keeping the subject in view */
 @media (min-width: 40rem) {
   .photo img {
     aspect-ratio: 4 / 3;
